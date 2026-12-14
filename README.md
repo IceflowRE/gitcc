@@ -14,17 +14,17 @@ A CLI version is also available at [GitHub](https://github.com/IceflowRE/gitcc-c
 
 ## Usage
 
-On Forgejo: `https://github.com/IceflowRE/gitcc@v3.0.0`  
-On GitHub: `IceflowRE/gitcc@v3.0.0`
+On Forgejo: `https://github.com/IceflowRE/gitcc@v3.0.1`  
+On GitHub: `IceflowRE/gitcc@v3.0.1`
 
 > [!note]
-> Both exact tags (`v3.0.0`) and the rolling tag (`v3`) are available.
+> Both exact tags (`v3.0.1`) and the rolling tag (`v3`) are available.
 > For security reasons, using exact tags is recommended, as rolling tags can be silently changed to point to a different commit.
 
 Minimal example:
 
 ```yaml
-- uses: IceflowRE/gitcc@v3.0.0
+- uses: IceflowRE/gitcc@v3.0.1
   with:
     validator: "regex"
     options: |
@@ -35,7 +35,7 @@ Minimal example:
 All options:
 
 ```yaml
-- uses: IceflowRE/gitcc@v3.0.0
+- uses: IceflowRE/gitcc@v3.0.1
   with:
     # Filepath to a validator file, relative to the root of the repository.
     validator_file: ""
@@ -63,7 +63,7 @@ Format: `[<tag>] <Good Description>` (e.g. `[ci] Fix testing suite installation`
 ### RegEx
 
 ```yaml
-- uses: IceflowRE/gitcc@v3.0.0
+- uses: IceflowRE/gitcc@v3.0.1
   with:
     validator: "regex"
     options: |
@@ -76,7 +76,7 @@ Format: `[<tag>] <Good Description>` (e.g. `[ci] Fix testing suite installation`
 Custom validators can be written in Javascript and placed as a plain file in your repository. Just use the path as a value for `validator_file`.
 
 ```yaml
-- uses: IceflowRE/gitcc@v3.0.0
+- uses: IceflowRE/gitcc@v3.0.1
   with:
     validator_file: ".github/workflows/myvalidator.mjs"
     options: |
@@ -132,6 +132,10 @@ export interface Commit {
 ```
 
 ## Changelog
+
+### 3.0.1
+
+- Update dependencies
 
 ### 3.0.0
 
